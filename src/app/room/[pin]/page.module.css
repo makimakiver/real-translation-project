@@ -1,0 +1,12 @@
+.topHeader {
+    display: flex;
+    flex-direction: column;
+}
+
+.pinCard {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid #e5e7eb;
+    align-items: center;
+    justify-content: center;
+}

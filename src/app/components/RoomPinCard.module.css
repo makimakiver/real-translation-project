@@ -1,0 +1,4 @@
+.card { border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px; background: #ffffff; color: #000; }
+.label { font-size: 12px; color: #000; margin-bottom: 8px; }
+.pin { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 4px; font-weight: 700; font-size: 24px; color: #000; }
+

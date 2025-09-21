@@ -1,0 +1,29 @@
+.wrap { max-width: 1000px; margin: 0 auto; padding: 24px; }
+.h1 { margin: 0 0 16px; font-weight: 800; font-size: 22px; color: #000; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+.card { border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px; background: #ffffff; color: #000; }
+.btn { padding: 10px 14px; border-radius: 10px; border: 1px solid #d1d5db; background: #ffffff; color: #000; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.btn:hover { background: #f3f4f6; color: #000; }
+.btnPrimary { background: #ffffff; color: #000; border-color: #111111; box-shadow: 0 1px 2px rgba(0,0,0,.06); font-weight: 600; }
+.label { font-size: 12px; color: #000; margin-bottom: 8px; }
+.input { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid #d1d5db; background: #ffffff; color: #000; }
+.input::placeholder { color: #6b7280; }
+.input:focus { outline: none; border-color: #111111; box-shadow: 0 0 0 1px #111111; }
+.grid { display: grid; gap: 16px; }
+.header { display:flex; align-items:center; gap:12px; justify-content:space-between; margin-bottom:12px; border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px; background: #ffffff; color: #000; width: 40%; align-self: center; justify-self: center;}
+.header2 { display:flex; align-items:center; justify-content:center; margin-bottom:12px; border-radius: 14px; padding: 16px; background: #ffffff; color: #000; width: 40%; align-self: center; justify-self: center;}
+.badge { display:inline-flex; align-items:center; gap:6px; padding:6px 10px; border:1px solid #e5e7eb; border-radius:999px; background: #ffffff; font-size:12px; color: #000; }
+.pin { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 4px; font-weight:700; font-size: 24px; color: #000; }
+.box { border:1px solid #e5e7eb; border-radius:12px; min-height:200px; display:flex; align-items:center; justify-content:center; background: #ffffff; color: #000; }
+.tabs { display:flex; gap:6px; justify-self: center; align-self: center;}
+.tab { padding:8px 12px; border:1px solid #d1d5db; border-radius:999px; background: #ffffff; color: #000; cursor:pointer; }
+.tabActive { background: #ffffff; color: #000; border-color: #111111; font-weight: 600; }
+.right { display:flex; align-items:center; gap:8px; }
+
+/* Home hero and CTAs */
+.hero { min-height: 70vh; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px; text-align:center; }
+.title { font-weight: 900; font-size: 36px; line-height: 1.1; color: #000; }
+.subtitle { color: #000; max-width: 56ch; }
+.btnRow { display:flex; gap:12px; flex-wrap:wrap; align-items:center; justify-content:center; }
+.ctaPrimary { font-size: 18px; padding: 14px 22px; background: #ffffff; color: #000; border-color: #111111; box-shadow: 0 1px 2px rgba(0,0,0,.06); font-weight: 600; }
+.ctaSecondary { font-size: 18px; padding: 14px 22px; background: #ffffff; color: #000; border-color: #d1d5db; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
